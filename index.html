@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ruchitha Gundlapalli Varalu — Data Analyst &amp; AI Engineer</title>
+<meta name="description" content="Portfolio of Ruchitha Gundlapalli Varalu — Data Analyst &amp; AI Engineer with 3+ years at EY and TCS. Master of AI, Monash University 2025. Melbourne, Australia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+<style>
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    background: #f8fafc;
+    color: #1e293b;
+    line-height: 1.6;
+    min-height: 100vh;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { background: #0f172a; color: #e2e8f0; }
+  }
+  strong { font-weight: 600; }
+
+  :root {
+    --t: #0F6E56;
+    --tl: rgba(15,110,86,.1);
+    --v: #534AB7;
+    --vl: rgba(83,74,183,.1);
+    --bg: #f8fafc;
+    --bg2: #ffffff;
+    --bg3: #f1f5f9;
+    --border: rgba(0,0,0,.1);
+    --text: #1e293b;
+    --muted: #64748b;
+    --radius: 12px;
+    --radius-sm: 8px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --t: #5DCAA5;
+      --tl: rgba(93,202,165,.12);
+      --v: #AFA9EC;
+      --vl: rgba(175,169,236,.12);
+      --bg: #0f172a;
+      --bg2: #1e293b;
+      --bg3: #0f172a;
+      --border: rgba(255,255,255,.1);
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+    }
+  }
+
+  .container { max-width: 860px; margin: 0 auto; padding: 32px 20px 60px; }
+
+  /* HERO */
+  .hero {
+    position: relative;
+    border-radius: var(--radius);
+    overflow: hidden;
+    background: var(--bg2);
+    border: 1px solid var(--border);
+    min-height: 320px;
+    margin-bottom: 20px;
+  }
+  #nc { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+  .hb { position: relative; z-index: 1; padding: 44px 28px; text-align: center; }
+  .avbadge {
+    display: inline-flex; align-items: center; gap: 7px;
+    background: var(--tl); border: 1px solid var(--t);
+    color: var(--t); font-size: 11px; padding: 5px 16px;
+    border-radius: 20px; letter-spacing: 1px; margin-bottom: 16px;
+  }
+  .ldot {
+    width: 7px; height: 7px; background: var(--t); border-radius: 50%;
+    animation: ld 1.5s ease-in-out infinite; flex-shrink: 0;
+  }
+  @keyframes ld { 0%,100%{transform:scale(1)} 50%{transform:scale(1.8);opacity:.35} }
+  .hname { font-size: 32px; font-weight: 700; color: var(--text); line-height: 1.2; min-height: 78px; }
+  .hrole { font-size: 15px; color: var(--muted); margin: 8px 0 0; }
+  .typeline { font-size: 13px; color: var(--t); font-family: 'Courier New', monospace; margin-top: 6px; min-height: 20px; }
+  .tcur { display: inline-block; width: 2px; height: 14px; background: var(--t); vertical-align: middle; animation: bl .7s step-end infinite; margin-left: 2px; }
+  @keyframes bl { 50%{opacity:0} }
+  .hpills { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 18px 0; }
+  .hp {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-size: 13px; color: var(--muted); background: var(--bg3);
+    border: 1px solid var(--border); padding: 6px 14px;
+    border-radius: var(--radius-sm);
+  }
+  .hp i { color: var(--t); font-size: 15px; }
+  .hbtns { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 18px; }
+  .btp {
+    background: var(--t); color: #fff; border: none;
+    padding: 11px 26px; border-radius: var(--radius-sm);
+    font-size: 14px; font-weight: 600; cursor: pointer;
+    display: inline-flex; align-items: center; gap: 7px;
+    transition: opacity .2s; text-decoration: none;
+  }
+  .btp:hover { opacity: .85; }
+  .bts {
+    background: transparent; color: var(--t); border: 1px solid var(--t);
+    padding: 11px 26px; border-radius: var(--radius-sm);
+    font-size: 14px; cursor: pointer;
+    display: inline-flex; align-items: center; gap: 7px;
+    transition: opacity .2s; text-decoration: none;
+  }
+  .bts:hover { opacity: .75; }
+
+  /* STATS */
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 20px; }
+  .sc {
+    background: var(--bg2); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 22px 16px; text-align: center;
+  }
+  .sc i { font-size: 24px; color: var(--t); margin-bottom: 8px; }
+  .sv { font-size: 32px; font-weight: 700; color: var(--text); line-height: 1; }
+  .sl { font-size: 12px; color: var(--muted); margin-top: 5px; line-height: 1.5; }
+
+  /* WHY HIRE ME */
+  .why { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 20px; }
+  .wc { background: var(--bg2); border: 1px solid var(--border); border-radius: var(--radius); padding: 22px 18px; }
+  .wi {
+    width: 46px; height: 46px; border-radius: var(--radius-sm);
+    background: var(--tl); display: flex; align-items: center;
+    justify-content: center; margin-bottom: 12px;
+  }
+  .wi i { font-size: 22px; color: var(--t); }
+  .wi.v { background: var(--vl); }
+  .wi.v i { color: var(--v); }
+  .wh { font-size: 14px; font-weight: 600; color: var(--text); margin-bottom: 6px; }
+  .wp { font-size: 13px; color: var(--muted); line-height: 1.65; }
+
+  /* SECTION HEADER */
+  .sh { display: flex; align-items: center; gap: 9px; margin-bottom: 14px; }
+  .sh i { font-size: 18px; color: var(--t); }
+  .sh h2 { font-size: 18px; font-weight: 700; color: var(--text); }
+  .sh-r { font-size: 12px; color: var(--muted); margin-left: auto; }
+  .dvdr { height: 1px; background: var(--border); margin: 8px 0 22px; }
+
+  /* SKILLS */
+  .skgrps { display: flex; flex-direction: column; gap: 16px; margin-bottom: 20px; }
+  .sglbl {
+    font-size: 11px; color: var(--muted); letter-spacing: 1px;
+    text-transform: uppercase; margin-bottom: 8px;
+    display: flex; align-items: center; gap: 6px;
+  }
+  .sglbl i { font-size: 15px; color: var(--v); }
+  .sgchips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-size: 13px; color: var(--text); background: var(--bg3);
+    border: 1px solid var(--border); padding: 6px 14px;
+    border-radius: var(--radius-sm); transition: border-color .2s;
+  }
+  .chip:hover { border-color: var(--t); }
+  .chip i { font-size: 15px; color: var(--t); }
+  .chip.v i { color: var(--v); }
+
+  /* EXPERIENCE */
+  .expl { display: flex; flex-direction: column; gap: 14px; margin-bottom: 20px; }
+  .ec {
+    background: var(--bg2); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 20px;
+    display: grid; grid-template-columns: 48px 1fr; gap: 16px;
+  }
+  .ebdg {
+    width: 48px; height: 48px; border-radius: var(--radius-sm);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 14px; font-weight: 700; flex-shrink: 0;
+  }
+  .eb-t { background: var(--tl); color: var(--t); }
+  .eb-v { background: var(--vl); color: var(--v); }
+  .eco { font-size: 12px; color: var(--muted); margin-bottom: 3px; display: flex; align-items: center; gap: 5px; }
+  .eco i { font-size: 14px; }
+  .erl { font-size: 15px; font-weight: 600; color: var(--text); }
+  .edt { font-size: 12px; color: var(--muted); margin: 3px 0 11px; font-family: 'Courier New', monospace; display: flex; align-items: center; gap: 5px; }
+  .edt i { font-size: 14px; }
+  .ebl { list-style: none; padding: 0; }
+  .ebl li { font-size: 13px; color: var(--muted); padding: 3px 0 3px 18px; position: relative; line-height: 1.7; }
+  .ebl li::before { content: ''; position: absolute; left: 5px; top: 11px; width: 5px; height: 5px; border-radius: 50%; background: var(--t); }
+  .etags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .etag { font-size: 11px; color: var(--t); background: var(--tl); padding: 3px 10px; border-radius: var(--radius-sm); }
+  .etag.v { color: var(--v); background: var(--vl); }
+
+  /* PROJECTS */
+  .pjgrid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-bottom: 20px; }
+  .pjc {
+    background: var(--bg2); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 20px; transition: border-color .2s; cursor: default;
+  }
+  .pjc:hover { border-color: var(--t); }
+  .pjhd { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 11px; }
+  .pjic { width: 42px; height: 42px; border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .pji-t { background: var(--tl); }
+  .pji-t i { color: var(--t); font-size: 20px; }
+  .pji-v { background: var(--vl); }
+  .pji-v i { color: var(--v); font-size: 20px; }
+  .pjar i { font-size: 16px; color: var(--border); transition: color .2s; }
+  .pjc:hover .pjar i { color: var(--t); }
+  .pjtl { font-size: 14px; font-weight: 600; color: var(--text); margin-bottom: 6px; }
+  .pjds { font-size: 13px; color: var(--muted); line-height: 1.65; margin-bottom: 11px; }
+  .pjtags { display: flex; flex-wrap: wrap; gap: 5px; }
+  .pjtag { font-size: 11px; color: var(--muted); background: var(--bg3); border: 1px solid var(--border); padding: 3px 9px; border-radius: var(--radius-sm); }
+
+  /* EDUCATION */
+  .educ {
+    background: var(--bg2); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 20px;
+    display: grid; grid-template-columns: 48px 1fr; gap: 16px; margin-bottom: 20px;
+  }
+  .edbdg { width: 48px; height: 48px; background: var(--vl); border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .edbdg i { font-size: 24px; color: var(--v); }
+  .edin { font-size: 12px; color: var(--muted); margin-bottom: 3px; }
+  .eddg { font-size: 15px; font-weight: 600; color: var(--text); }
+  .eddt { font-size: 12px; color: var(--muted); font-family: 'Courier New', monospace; margin: 3px 0 8px; }
+  .ednt { font-size: 13px; color: var(--muted); line-height: 1.65; }
+
+  /* CONTACT */
+  .ctgrid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-bottom: 20px; }
+  .ctc {
+    background: var(--bg2); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 15px 18px;
+    display: flex; align-items: center; gap: 13px; transition: border-color .2s;
+  }
+  .ctc:hover { border-color: var(--t); }
+  .ctci { width: 40px; height: 40px; border-radius: var(--radius-sm); background: var(--tl); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .ctci i { font-size: 19px; color: var(--t); }
+  .ctci.v { background: var(--vl); }
+  .ctci.v i { color: var(--v); }
+  .ctlb { font-size: 11px; color: var(--muted); }
+  .ctvl { font-size: 14px; font-weight: 500; color: var(--text); margin-top: 2px; }
+
+  /* FOOTER */
+  footer { text-align: center; padding: 28px 20px; font-size: 12px; color: var(--muted); border-top: 1px solid var(--border); margin-top: 12px; }
+
+  /* REVEAL */
+  .rv { opacity: 0; transform: translateY(18px); transition: opacity .55s, transform .55s; }
+  .rv.in { opacity: 1; transform: translateY(0); }
+
+  /* RESPONSIVE */
+  @media (max-width: 600px) {
+    .stats, .why, .pjgrid, .ctgrid { grid-template-columns: 1fr; }
+    .why { grid-template-columns: repeat(2, 1fr); }
+    .hname { font-size: 26px; }
+    .container { padding: 20px 14px 50px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+  <!-- HERO -->
+  <div class="hero">
+    <canvas id="nc"></canvas>
+    <div class="hb">
+      <div class="avbadge"><span class="ldot"></span>Available now &nbsp;·&nbsp; Melbourne</div>
+      <div class="hname" id="hname">&nbsp;</div>
+      <div class="hrole">Data Analyst &amp; AI Engineer</div>
+      <div class="typeline"><span id="tl"></span><span class="tcur"></span></div>
+      <div class="hpills">
+        <span class="hp"><i class="ti ti-map-pin" aria-hidden="true"></i>Melbourne, VIC</span>
+        <span class="hp"><i class="ti ti-id-badge" aria-hidden="true"></i>485 Visa · Full work rights</span>
+        <span class="hp"><i class="ti ti-school" aria-hidden="true"></i>Master of AI · Monash 2025</span>
+        <span class="hp"><i class="ti ti-briefcase" aria-hidden="true"></i>3+ yrs Data &amp; AI · EY &amp; TCS</span>
+      </div>
+      <div class="hbtns">
+        <a class="btp" href="#ex"><i class="ti ti-briefcase" aria-hidden="true"></i>View experience</a>
+        <a class="bts" href="#ct"><i class="ti ti-mail" aria-hidden="true"></i>Get in touch</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- STATS -->
+  <div class="stats rv">
+    <div class="sc">
+      <div><i class="ti ti-briefcase" aria-hidden="true"></i></div>
+      <div class="sv" data-target="3" data-suffix="+">3+</div>
+      <div class="sl">Years professional<br>experience</div>
+    </div>
+    <div class="sc">
+      <div><i class="ti ti-trending-up" aria-hidden="true"></i></div>
+      <div class="sv" data-target="25" data-suffix="%">25%</div>
+      <div class="sl">Fraud detection<br>improvement at EY</div>
+    </div>
+    <div class="sc">
+      <div><i class="ti ti-chart-bar" aria-hidden="true"></i></div>
+      <div class="sv" data-target="40" data-suffix="%">40%</div>
+      <div class="sl">Manual reporting<br>effort reduced</div>
+    </div>
+  </div>
+
+  <!-- WHY HIRE ME -->
+  <div class="rv">
+    <div class="sh"><i class="ti ti-sparkles" aria-hidden="true"></i><h2>Why hire me</h2></div>
+    <div class="why">
+      <div class="wc">
+        <div class="wi"><i class="ti ti-adjustments-horizontal" aria-hidden="true"></i></div>
+        <div class="wh">Data + AI depth</div>
+        <div class="wp">Turns raw data into decisions — from SQL pipelines and Power BI dashboards to ML models and RAG systems.</div>
+      </div>
+      <div class="wc">
+        <div class="wi v"><i class="ti ti-trending-up" aria-hidden="true"></i></div>
+        <div class="wh">Proven, measurable wins</div>
+        <div class="wp">25% fraud detection lift and 40% reporting reduction at Big-4 — real outcomes, not just tasks.</div>
+      </div>
+      <div class="wc">
+        <div class="wi"><i class="ti ti-rocket" aria-hidden="true"></i></div>
+        <div class="wh">Ready to contribute now</div>
+        <div class="wp">Full Australian work rights, Melbourne-based, and actively building AI solutions today.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="dvdr"></div>
+
+  <!-- SKILLS -->
+  <div class="rv">
+    <div class="sh"><i class="ti ti-tool" aria-hidden="true"></i><h2>Technical skills</h2></div>
+    <div class="skgrps">
+      <div>
+        <div class="sglbl"><i class="ti ti-brain" aria-hidden="true"></i>AI &amp; machine learning</div>
+        <div class="sgchips">
+          <span class="chip"><i class="ti ti-sparkles" aria-hidden="true"></i>Generative AI</span>
+          <span class="chip"><i class="ti ti-link" aria-hidden="true"></i>LangChain</span>
+          <span class="chip"><i class="ti ti-messages" aria-hidden="true"></i>RAG</span>
+          <span class="chip"><i class="ti ti-chart-dots" aria-hidden="true"></i>Scikit-learn</span>
+          <span class="chip"><i class="ti ti-wand" aria-hidden="true"></i>NLP</span>
+          <span class="chip"><i class="ti ti-topology-star" aria-hidden="true"></i>Deep Learning</span>
+        </div>
+      </div>
+      <div>
+        <div class="sglbl"><i class="ti ti-chart-bar" aria-hidden="true"></i>Analytics &amp; BI</div>
+        <div class="sgchips">
+          <span class="chip v"><i class="ti ti-report-analytics" aria-hidden="true"></i>Power BI</span>
+          <span class="chip v"><i class="ti ti-layout-dashboard" aria-hidden="true"></i>Tableau</span>
+          <span class="chip v"><i class="ti ti-database" aria-hidden="true"></i>SQL</span>
+          <span class="chip v"><i class="ti ti-chart-line" aria-hidden="true"></i>Data analysis</span>
+        </div>
+      </div>
+      <div>
+        <div class="sglbl"><i class="ti ti-code" aria-hidden="true"></i>Programming</div>
+        <div class="sgchips">
+          <span class="chip"><i class="ti ti-brand-python" aria-hidden="true"></i>Python</span>
+          <span class="chip"><i class="ti ti-database" aria-hidden="true"></i>SQL</span>
+          <span class="chip"><i class="ti ti-git-branch" aria-hidden="true"></i>Git</span>
+        </div>
+      </div>
+      <div>
+        <div class="sglbl"><i class="ti ti-users" aria-hidden="true"></i>Data analysis &amp; reporting</div>
+        <div class="sgchips">
+          <span class="chip v"><i class="ti ti-table" aria-hidden="true"></i>Exploratory data analysis</span>
+          <span class="chip v"><i class="ti ti-filter" aria-hidden="true"></i>Data cleaning &amp; wrangling</span>
+          <span class="chip v"><i class="ti ti-refresh" aria-hidden="true"></i>Agile / Scrum</span>
+          <span class="chip v"><i class="ti ti-presentation" aria-hidden="true"></i>Stakeholder reporting</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="dvdr"></div>
+
+  <!-- EXPERIENCE -->
+  <div class="rv" id="ex">
+    <div class="sh"><i class="ti ti-briefcase" aria-hidden="true"></i><h2>Experience</h2><span class="sh-r">3+ years · 3 companies</span></div>
+    <div class="expl">
+      <div class="ec">
+        <div class="ebdg eb-t" style="font-size:11px;text-align:center;line-height:1.2;">CS</div>
+        <div>
+          <div class="eco"><i class="ti ti-building" aria-hidden="true"></i>Centelon Solutions · Melbourne</div>
+          <div class="erl">IT Delivery Intern</div>
+          <div class="edt"><i class="ti ti-calendar" aria-hidden="true"></i>Jun 2026 – Present</div>
+          <ul class="ebl">
+            <li>Designing AI-driven delivery workflows using Python and LLM tooling</li>
+            <li>Applying Generative AI and RAG systems to reduce manual effort in service processes</li>
+            <li>Analysing operational data to surface process inefficiencies and support delivery decisions</li>
+          </ul>
+          <div class="etags">
+            <span class="etag">Python</span>
+            <span class="etag">LLM</span>
+            <span class="etag">RAG</span>
+            <span class="etag v">Gen AI</span>
+          </div>
+        </div>
+      </div>
+      <div class="ec">
+        <div class="ebdg eb-t">EY</div>
+        <div>
+          <div class="eco"><i class="ti ti-building" aria-hidden="true"></i>Ernst &amp; Young (Big-4) · Bangalore</div>
+          <div class="erl">Consultant → Associate Consultant</div>
+          <div class="edt"><i class="ti ti-calendar" aria-hidden="true"></i>Jan 2022 – Jul 2023</div>
+          <ul class="ebl">
+            <li>Analysed large datasets across compliance &amp; risk functions to surface trends, anomalies, and actionable insights</li>
+            <li>Built and validated ML models (gradient boosting, tree classifiers) for AML/fraud detection — <strong>25% improvement</strong> in detection efficiency</li>
+            <li>Developed Power BI dashboards and automated reporting pipelines — <strong>40% reduction</strong> in manual reporting effort</li>
+            <li>Delivered data-driven insights to stakeholders through structured reporting and Agile sprint reviews</li>
+          </ul>
+          <div class="etags">
+            <span class="etag">Business Analysis</span>
+            <span class="etag">Machine Learning</span>
+            <span class="etag">Power BI</span>
+            <span class="etag v">Agile</span>
+          </div>
+        </div>
+      </div>
+      <div class="ec">
+        <div class="ebdg eb-v">TCS</div>
+        <div>
+          <div class="eco"><i class="ti ti-building" aria-hidden="true"></i>Tata Consultancy Services · Tamil Nadu</div>
+          <div class="erl">Assistant System Engineer</div>
+          <div class="edt"><i class="ti ti-calendar" aria-hidden="true"></i>Aug 2020 – Jan 2022</div>
+          <ul class="ebl">
+            <li>Developed Python automation scripts to streamline repetitive data processing workflows</li>
+            <li>Built Tableau dashboards for business KPI and operational performance reporting</li>
+            <li>Performed data integrity checks and QA across enterprise analytics pipelines</li>
+          </ul>
+          <div class="etags">
+            <span class="etag v">Python</span>
+            <span class="etag v">Tableau</span>
+            <span class="etag v">SQL</span>
+            <span class="etag v">Automation</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="dvdr"></div>
+
+  <!-- PROJECTS -->
+  <div class="rv">
+    <div class="sh"><i class="ti ti-rocket" aria-hidden="true"></i><h2>Featured projects</h2></div>
+    <div class="pjgrid">
+      <div class="pjc">
+        <div class="pjhd">
+          <div class="pjic pji-t"><i class="ti ti-salad" aria-hidden="true"></i></div>
+          <div class="pjar"><i class="ti ti-arrow-up-right" aria-hidden="true"></i></div>
+        </div>
+        <div class="pjtl">NutriNest — AI child health platform</div>
+        <div class="pjds">End-to-end AI analytics platform with RAG recommendation engine, predictive modelling, and Generative AI. Monash capstone 2024–25.</div>
+        <div class="pjtags"><span class="pjtag">Python</span><span class="pjtag">RAG</span><span class="pjtag">LangChain</span><span class="pjtag">Gen AI</span></div>
+      </div>
+      <div class="pjc">
+        <div class="pjhd">
+          <div class="pjic pji-v"><i class="ti ti-shield-check" aria-hidden="true"></i></div>
+          <div class="pjar"><i class="ti ti-arrow-up-right" aria-hidden="true"></i></div>
+        </div>
+        <div class="pjtl">AML fraud detection system</div>
+        <div class="pjds">Gradient boosting &amp; tree classifier suite for AML/fraud detection at EY. 25% improvement over prior rule-based systems.</div>
+        <div class="pjtags"><span class="pjtag">Scikit-learn</span><span class="pjtag">XGBoost</span><span class="pjtag">Power BI</span></div>
+      </div>
+      <div class="pjc">
+        <div class="pjhd">
+          <div class="pjic pji-t"><i class="ti ti-eye" aria-hidden="true"></i></div>
+          <div class="pjar"><i class="ti ti-arrow-up-right" aria-hidden="true"></i></div>
+        </div>
+        <div class="pjtl">Driver drowsiness detection</div>
+        <div class="pjds">Real-time computer vision using facial landmark analysis and CNN. 85% accuracy on test set. Bachelor capstone 2019.</div>
+        <div class="pjtags"><span class="pjtag">OpenCV</span><span class="pjtag">CNN</span><span class="pjtag">Python</span></div>
+      </div>
+      <div class="pjc">
+        <div class="pjhd">
+          <div class="pjic pji-v"><i class="ti ti-report" aria-hidden="true"></i></div>
+          <div class="pjar"><i class="ti ti-arrow-up-right" aria-hidden="true"></i></div>
+        </div>
+        <div class="pjtl">Enterprise reporting automation</div>
+        <div class="pjds">Python automation scripts and Tableau dashboards replacing manual reporting at TCS. Improved data integrity across analytics pipelines.</div>
+        <div class="pjtags"><span class="pjtag">Python</span><span class="pjtag">Tableau</span><span class="pjtag">SQL</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="dvdr"></div>
+
+  <!-- EDUCATION -->
+  <div class="rv">
+    <div class="sh"><i class="ti ti-school" aria-hidden="true"></i><h2>Education</h2></div>
+    <div class="educ">
+      <div class="edbdg"><i class="ti ti-school" aria-hidden="true"></i></div>
+      <div>
+        <div class="edin"><i class="ti ti-building" style="font-size:13px;vertical-align:-1px" aria-hidden="true"></i> Monash University · Melbourne</div>
+        <div class="eddg">Master of Artificial Intelligence</div>
+        <div class="eddt">2023 – 2025</div>
+        <div class="ednt">Coursework: Machine Learning, Deep Learning, NLP, Big Data Analytics, Automated Reasoning, Generative AI.<br>Capstone: NutriNest — RAG-based AI child health platform with predictive modelling and Generative AI.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="dvdr"></div>
+
+  <!-- CONTACT -->
+  <div class="rv" id="ct">
+    <div class="sh"><i class="ti ti-send" aria-hidden="true"></i><h2>Let's connect</h2></div>
+    <div class="ctgrid">
+      <div class="ctc">
+        <div class="ctci"><i class="ti ti-map-pin" aria-hidden="true"></i></div>
+        <div><div class="ctlb">Location</div><div class="ctvl">Melbourne, VIC, Australia</div></div>
+      </div>
+      <div class="ctc">
+        <div class="ctci v"><i class="ti ti-brand-linkedin" aria-hidden="true"></i></div>
+        <div><div class="ctlb">LinkedIn</div><div class="ctvl">linkedin.com/in/ruchitha-gundlapalli</div></div>
+      </div>
+      <div class="ctc">
+        <div class="ctci"><i class="ti ti-id-badge" aria-hidden="true"></i></div>
+        <div><div class="ctlb">Visa status</div><div class="ctvl">485 Post-Study · Full work rights</div></div>
+      </div>
+      <div class="ctc">
+        <div class="ctci v"><i class="ti ti-mail" aria-hidden="true"></i></div>
+        <div><div class="ctlb">Email</div><div class="ctvl">ruchitha0914@gmail.com</div></div>
+      </div>
+      <div class="ctc">
+        <div class="ctci"><i class="ti ti-target" aria-hidden="true"></i></div>
+        <div><div class="ctlb">Seeking roles</div><div class="ctvl">Data Analyst · Business Analyst · AI/ML Engineer</div></div>
+      </div>
+      <div class="ctc">
+        <div class="ctci v"><i class="ti ti-calendar-check" aria-hidden="true"></i></div>
+        <div><div class="ctlb">Availability</div><div class="ctvl">Available immediately</div></div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  Ruchitha Gundlapalli Varalu &nbsp;·&nbsp; Melbourne 2025 &nbsp;·&nbsp; Data Analyst &amp; AI Engineer
+</footer>
+
+<script>
+(function(){
+  const canvas = document.getElementById('nc');
+  if (!canvas) return;
+  const hero = canvas.parentElement;
+  function resize() {
+    canvas.width = hero.offsetWidth;
+    canvas.height = hero.offsetHeight || 320;
+  }
+  resize();
+  window.addEventListener('resize', resize);
+  const ctx = canvas.getContext('2d');
+  const mouse = { x: -9999, y: -9999 };
+  canvas.addEventListener('mousemove', e => {
+    const r = canvas.getBoundingClientRect();
+    mouse.x = e.clientX - r.left;
+    mouse.y = e.clientY - r.top;
+  });
+  canvas.addEventListener('mouseleave', () => { mouse.x = -9999; mouse.y = -9999; });
+  const isDark = window.matchMedia && window.matchMedia('(prefers-color-scheme:dark)').matches;
+  const tc = isDark ? 'rgba(93,202,165,' : 'rgba(15,110,86,';
+  const vc = isDark ? 'rgba(175,169,236,' : 'rgba(83,74,183,';
+  let pts = [];
+  function initPts() {
+    const W = canvas.width, H = canvas.height;
+    pts = Array.from({ length: 60 }, () => ({
+      x: Math.random() * W, y: Math.random() * H,
+      vx: (Math.random() - .5) * .3, vy: (Math.random() - .5) * .3,
+      r: Math.random() * 1.4 + .5, teal: Math.random() > .45
+    }));
+  }
+  initPts();
+  window.addEventListener('resize', initPts);
+  function frame() {
+    const W = canvas.width, H = canvas.height;
+    ctx.clearRect(0, 0, W, H);
+    for (let i = 0; i < pts.length; i++) {
+      const a = pts[i];
+      for (let j = i + 1; j < pts.length; j++) {
+        const b = pts[j];
+        const dx = a.x - b.x, dy = a.y - b.y, d = Math.sqrt(dx * dx + dy * dy);
+        if (d < 120) {
+          ctx.strokeStyle = (a.teal ? tc : vc) + ((1 - d / 120) * .22) + ')';
+          ctx.lineWidth = .5;
+          ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+        }
+      }
+      const mdx = a.x - mouse.x, mdy = a.y - mouse.y, md = Math.sqrt(mdx * mdx + mdy * mdy);
+      if (md < 110 && md > 0) { const f = (1 - md / 110) * .05; a.vx += (mdx / md) * f; a.vy += (mdy / md) * f; }
+      a.vx *= .97; a.vy *= .97;
+      a.x += a.vx; a.y += a.vy;
+      if (a.x < 0 || a.x > W) a.vx *= -1;
+      if (a.y < 0 || a.y > H) a.vy *= -1;
+      ctx.fillStyle = (a.teal ? tc : vc) + '.7)';
+      ctx.beginPath(); ctx.arc(a.x, a.y, a.r, 0, Math.PI * 2); ctx.fill();
+    }
+    requestAnimationFrame(frame);
+  }
+  frame();
+
+  const nameEl = document.getElementById('hname');
+  const target = 'Ruchitha\nGundlapalli Varalu';
+  const chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!@#$%&';
+  let tick = 0;
+  const accent = isDark ? '#5DCAA5' : '#0F6E56';
+  function scramble() {
+    const lines = target.split('\n');
+    let pos = 0;
+    nameEl.innerHTML = lines.map(line => {
+      const out = line.split('').map((c, i) => {
+        const gi = pos + i;
+        if (c === ' ') return ' ';
+        if (tick > gi * 3) return `<span>${c}</span>`;
+        return `<span style="color:${accent}">${chars[Math.floor(Math.random() * chars.length)]}</span>`;
+      }).join('');
+      pos += line.length;
+      return out;
+    }).join('<br>');
+    tick++;
+    if (tick < target.replace('\n', '').length * 3 + 8) requestAnimationFrame(scramble);
+  }
+  setTimeout(scramble, 400);
+
+  const roles = ['Master of Artificial Intelligence · Monash', 'Data Analyst @ Ernst & Young (Big-4)', 'Data & Reporting Analyst @ Tata Consultancy Services', '485 Visa · Full Australian work rights'];
+  const tlEl = document.getElementById('tl');
+  let ri = 0, ci = 0, del = false;
+  function type() {
+    const cur = roles[ri];
+    if (!del) { tlEl.textContent = cur.slice(0, ++ci); if (ci === cur.length) { del = true; setTimeout(type, 1800); return; } }
+    else { tlEl.textContent = cur.slice(0, --ci); if (ci === 0) { del = false; ri = (ri + 1) % roles.length; } }
+    setTimeout(type, del ? 32 : 52);
+  }
+  setTimeout(type, 1800);
+
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('in');
+        e.target.querySelectorAll('[data-target]').forEach(el => {
+          const tgt = +el.dataset.target, sfx = el.dataset.suffix || '';
+          const st = performance.now();
+          (function cnt(now) {
+            const p = Math.min((now - st) / 1400, 1), ep = 1 - Math.pow(1 - p, 3);
+            el.textContent = Math.round(ep * tgt) + sfx;
+            if (p < 1) requestAnimationFrame(cnt);
+          })(st);
+        });
+      }
+    });
+  }, { threshold: .1 });
+  document.querySelectorAll('.rv').forEach(el => io.observe(el));
+})();
+</script>
+</body>
+</html>
